@@ -5,3 +5,5 @@
 如果您在游戏过程中遇到任何问题，请通过电子邮件与我联系或向我的github提出问题。 我的Email地址是：
 
 [z668ky@163.com](z668ky@163.com)
+
+[d4e1ha@yeah.net](d4e1ha@yeah.net)
